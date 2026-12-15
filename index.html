@@ -75,27 +75,12 @@
   .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
   .btn-ghost:hover{border-color:#b9c9c0}
 
-  /* phone mock */
+  /* phone frame + gerçek uygulama ekranı */
   .phone{
-    width:270px;margin:0 auto;aspect-ratio:9/18.6;
-    background:#0d1a13;border-radius:38px;padding:11px;
+    width:min(292px,76vw);margin:0 auto;background:#0d1a13;border-radius:40px;padding:10px;
     box-shadow:0 30px 60px -20px rgba(6,45,28,.45), 0 0 0 1px #1d3025 inset;
   }
-  .phone-screen{
-    height:100%;border-radius:29px;overflow:hidden;background:var(--bg);
-    display:flex;flex-direction:column;font-size:12px;
-  }
-  .ps-bar{background:var(--green);color:#fff;padding:20px 14px 12px;font-weight:800;font-size:14px;display:flex;align-items:center;gap:7px}
-  .ps-bar svg{flex:0 0 auto}
-  .ps-card{background:#fff;margin:10px;border-radius:12px;padding:10px 12px;border:1px solid var(--line)}
-  .ps-hello{color:var(--muted);font-size:11px}
-  .ps-hello b{display:block;color:var(--ink);font-size:13.5px}
-  .ps-tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:0 10px}
-  .ps-tile{background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 4px;text-align:center;font-size:9.5px;font-weight:700;color:#33473c}
-  .ps-tile i{display:block;font-style:normal;font-size:16px;margin-bottom:4px}
-  .ps-sum{margin:10px;font-size:10px;color:var(--muted)}
-  .ps-sum div{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px dashed #e4ece7}
-  .ps-sum b{color:var(--green)}
+  .phone img{display:block;width:100%;height:auto;border-radius:31px}
 
   /* ---------- Sections ---------- */
   section{padding:54px 0}
@@ -194,30 +179,8 @@
       </p>
     </div>
 
-    <div class="phone" aria-hidden="true">
-      <div class="phone-screen">
-        <div class="ps-bar">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"/></svg>
-          KohaStaff
-        </div>
-        <div class="ps-card">
-          <div class="ps-hello">Merhaba,<b>Personel</b></div>
-        </div>
-        <div class="ps-tiles">
-          <div class="ps-tile"><i>📤</i>Kitap Ver</div>
-          <div class="ps-tile"><i>📥</i>Kitap Al</div>
-          <div class="ps-tile"><i>✨</i>AI Katalog</div>
-          <div class="ps-tile"><i>🔎</i>Katalog Ara</div>
-          <div class="ps-tile"><i>📚</i>Katalog</div>
-          <div class="ps-tile"><i>👤</i>Üye Ara</div>
-        </div>
-        <div class="ps-card ps-sum" style="margin-top:10px">
-          <div><span>Bugün ödünç</span><b>12</b></div>
-          <div><span>Bugün iade</span><b>9</b></div>
-          <div><span>Raftan alınacak</span><b>3</b></div>
-          <div style="border:none"><span>Geciken</span><b>2</b></div>
-        </div>
-      </div>
+    <div class="phone">
+      <img src="img/ana-sayfa.png" alt="KohaStaff ana ekranı: hızlı işlemler, günlük özet ve bekleyen işler">
     </div>
   </div>
 </div>
