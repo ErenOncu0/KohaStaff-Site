@@ -25,6 +25,6 @@ kod paylaşıma açıldığında bağlantı buradan verilecektir.
 ## Notlar
 
 - Sayfa tamamen statiktir: sunucu, takip kodu, harici font veya CDN yok.
-- Ekran görüntüleri uygulamanın kendi renk paleti ve `drawable` ikonlarıyla hazırlanmıştır.
+- Ekran görüntüleri uygulamanın gerçek Android ekranlarından (emülatör + yerel Koha test sunucusu, örnek veri) alınmıştır.
 - Koha, [koha-community.org](https://koha-community.org/) tarafından geliştirilen özgür bir kütüphane
   otomasyon sistemidir; KohaStaff bağımsız bir istemcidir.
