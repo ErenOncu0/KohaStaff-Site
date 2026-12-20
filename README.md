@@ -17,6 +17,9 @@
 Uygulama dosyası bu deponun **[Releases](https://github.com/ErenOncu0/KohaStaff-Site/releases)** bölümünde yayınlanır
 (80 MB olduğu için depo geçmişine değil, sürüm eki olarak eklenir).
 
+Son APK'yı doğrudan indirme bağlantısı:
+<https://github.com/ErenOncu0/KohaStaff-Site/releases/latest/download/app-debug.apk>
+
 ## Kaynak kod
 
 Kaynak depo (`KohaStaff`) şu an **özel**. Site bu depodaki `docs/index.html` dosyasından üretilir;
